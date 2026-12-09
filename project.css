@@ -1,0 +1,75 @@
+
+img{
+    width: 375px;
+    height: 230px;
+    margin-left: 355px;
+    margin-top: 85px;
+    background: transparent;
+    background-color: transparent ;
+    mix-blend-mode: multiply;
+}
+.search-text{
+    width: 35%;
+    margin-left: 350px;
+    margin-bottom: 40px;
+    border-radius: 22px;
+    border-color: grey;
+    height: 22px;
+    border: 1px solid grey;
+    z-index: 10;
+}
+.search-box{
+   display: flex;
+   margin-top: -60px;
+   flex-direction: column;
+   
+}
+#b1{width: 10%;margin-left: 420px;margin-top: -20px;opacity: 0.7; }
+#b2{width: 12%;margin-left: 545px;margin-top: -20px;opacity: 0.7; }
+.navbar{
+    font-size: small;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+a{
+    text-decoration: none;
+}
+hr{
+    margin-top: 180px;
+    
+}
+.down{
+    position: fixed;
+    bottom: 13px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+footer{
+    font-size: small;
+}
+aside{
+    display: FLEX;
+    flex-direction: row;
+    gap: 20px;
+    margin-left: 700px;
+}
+
+  body {
+    background: linear-gradient( -45deg, rgb(228, 223, 235),rgb(228, 223, 235),rgb(236, 116, 226),rgb(236, 99, 191),white,white, #f3f791, rgb(251, 253, 95), white,white, #9dfa94, rgb(150, 255, 150), rgb(245, 241, 241),rgb(228, 223, 235),  #8cd6f1, #81d5f7,rgb(241, 234, 234),rgb(228, 223, 235),rgb(226, 105, 105),rgb(235, 64, 64) );
+    background-attachment: fixed;
+    background-size: 300% 300%;
+    animation: gradientShift 25s linear infinite;
+}
+@keyframes gradientShift{
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
